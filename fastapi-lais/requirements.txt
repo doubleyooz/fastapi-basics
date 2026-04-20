@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+tensorflow
+keras
+seaborn
+matplotlib
+
+sqlmodel
+bcrypt
+jwt
