@@ -1,0 +1,15 @@
+fastapi[standard]
+uvicorn[standard]
+pydantic
+opencv-python
+python-multipart
+numpy
+sqlalchemy[asyncio]
+authlib
+pyjwt
+httpx
+asyncpg
+slowapi
+itsdangerous
+alembic
+boto3
